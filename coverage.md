@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"coverage","message":"79.18%","namedLogo":"jest","color":"hsl(98,75%,50%)"}
+{"schemaVersion":1,"label":"coverage","message":"91.94%","namedLogo":"jest","color":"hsl(120,75%,50%)"}
